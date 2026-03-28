@@ -1,0 +1,24 @@
+body{
+    font-size: 24px;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+h1{
+    color: rgb(120, 41, 41);
+}
+
+
+img{
+    width: 300px;
+    border-radius: 20px;
+    border: 4px solid rgb(120, 41, 41);
+    margin-top: 50px;
+}
+
+img#gato {
+    position: absolute; /* importante para usar left */
+    width: 200px;
+    top: 300px; /* posição vertical inicial */
+    left: 0; /* posição horizontal inicial */
+}
