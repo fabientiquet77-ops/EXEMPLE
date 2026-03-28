@@ -4,7 +4,7 @@ let posicao = 0;
 
 function animar() {
     posicao += 2;
-    img.style.left = posicao + "px"; // move para a direita
+    img.style.left = posicao + "px";
 
     requestAnimationFrame(animar);
 }
